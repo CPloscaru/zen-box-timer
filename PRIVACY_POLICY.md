@@ -20,10 +20,22 @@ Zen Box Timer contains no ads. There are no banners, ad trackers, or intrusive t
 All features (timers, local session history, settings) are stored on your device. Nothing is synced, shared, or sent elsewhere.
 
 ## Permissions Required
-The app may request minimal permissions based on your OS (e.g., notifications for timer end alerts), but no sensitive permissions like location, contacts, camera, or external storage access are used.
+The app may request minimal permissions based on your OS:
+- **Notifications**: For timer end alerts (optional)
+- **Audio playback**: To play relaxation sounds (Tibetan bowl sounds)
+
+The app does NOT use:
+- Location tracking
+- Camera access
+- Contacts access
+- Microphone/recording
+- External storage access
+- Any other sensitive permissions
 
 ## Technologies Used
-None: No cloud services, analytics (Google Analytics, Firebase, etc.), trackers, or third-party libraries that collect data.
+The app uses open-source libraries including Expo SDK, React Native Skia for graphics rendering, and expo-audio for sound playback. These libraries operate entirely locally on your device and do not collect, transmit, or share any user data.
+
+No analytics services (Google Analytics, Firebase, etc.), advertising SDKs, or data tracking tools are included.
 
 ## Your Rights
 In compliance with GDPR (General Data Protection Regulation) and applicable laws:
